@@ -1,6 +1,7 @@
+# Kristenn Smith
 # IT-140-m7-project-two-submission
 
-# How to play details
+# Game play instructions
 def show_instructions():
     print("Welcome to The Cursed Garden Text Adventure Game")
     print("Collect 6 items to win the game, or be defeated by the Poison Ivy Queen")
@@ -28,6 +29,7 @@ rooms = {
     'exit': {},
 }
 
+# move commands and items 
 directions = {'north', 'south', 'east', 'west'}
 items = ['enchanted pruning shears', 'healing potion', 'moonflower seed', 'fairydust fertilizer', 'golden watering can','ancient watering can', 'villain']
 
@@ -41,7 +43,7 @@ current_room = 'The Forgotten Greenhouse'
 show_instructions()
 
 
-# loop to move between rooms
+# main game loop
 while True:
     player_status()
     move_command = input('Enter your move: ').split()
